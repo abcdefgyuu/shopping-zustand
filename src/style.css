@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* For WebKit browsers (Chrome, Safari) */
+.cat-btn-gp::-webkit-scrollbar {
+  display: none; /* Hides the scrollbar */
+}
+
+/* For Firefox */
+.cat-btn-gp {
+  scrollbar-width: none; /* Hides the scrollbar */
+}
